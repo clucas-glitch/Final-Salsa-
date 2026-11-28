@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A0B0B"/>
+      <stop offset="0.6" stop-color="#7a1a10"/>
+      <stop offset="1" stop-color="#F77F00"/>
+    </linearGradient>
+    <radialGradient id="vinyl" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E63946"/>
+      <stop offset="1" stop-color="#C1121F"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- fondo / escenario -->
+  <rect x="0" y="0" width="1280" height="300" fill="#1A0B0B" opacity="0.5"/>
+  <circle cx="200" cy="120" r="14" fill="#FCBF49"/>
+  <circle cx="400" cy="70" r="10" fill="#F77F00"/>
+  <circle cx="900" cy="100" r="16" fill="#FCBF49"/>
+  <circle cx="1100" cy="150" r="10" fill="#F77F00"/>
+
+  <!-- disco 3D (vista elevada) -->
+  <ellipse cx="640" cy="500" rx="480" ry="170" fill="#0d0505" stroke="#FCBF49" stroke-width="3"/>
+  <ellipse cx="640" cy="490" rx="480" ry="170" fill="url(#vinyl)"/>
+  <ellipse cx="640" cy="490" rx="400" ry="140" fill="none" stroke="#1A0B0B" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="640" cy="490" rx="320" ry="110" fill="none" stroke="#1A0B0B" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="640" cy="490" rx="240" ry="82" fill="none" stroke="#1A0B0B" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="640" cy="490" rx="110" ry="38" fill="#FCBF49"/>
+
+  <!-- pareja bailando (siluetas) -->
+  <g fill="#1A0B0B" stroke="#F5E6CA" stroke-width="3">
+    <circle cx="600" cy="300" r="26"/>
+    <path d="M 600 326 L 585 440 L 560 480 M 600 326 L 622 440 L 640 480 M 600 340 L 650 380"/>
+    <circle cx="690" cy="310" r="24"/>
+    <path d="M 690 334 L 705 450 L 725 480 M 690 334 L 668 450 L 650 480 M 690 350 L 640 385"/>
+  </g>
+  <path d="M 674 420 Q 700 400 740 430 Q 710 470 674 450 Z" fill="#F77F00" opacity="0.85"/>
+
+  <!-- titulo -->
+  <text x="640" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="bold" fill="#F5E6CA">Salsa en Vinilo</text>
+  <text x="640" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="5" fill="#FCBF49">GIRA · BAILA · CAMBIA DE CANCIÓN</text>
+
+  <!-- flecha de giro -->
+  <path d="M 190 540 Q 150 490 200 450" stroke="#FCBF49" stroke-width="5" fill="none" stroke-dasharray="10 8"/>
+  <text x="60" y="590" font-family="Arial, sans-serif" font-size="20" fill="#F5E6CA">el disco gira lento</text>
+
+  <!-- indicador scroll -->
+  <rect x="1150" y="300" width="36" height="70" rx="18" fill="none" stroke="#F5E6CA" stroke-width="3"/>
+  <circle cx="1168" cy="325" r="6" fill="#FCBF49"/>
+  <text x="1168" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#F5E6CA">scroll = zoom</text>
+
+  <!-- selector de cancion -->
+  <rect x="440" y="650" width="400" height="48" rx="24" fill="#1A0B0B" opacity="0.8" stroke="#FCBF49" stroke-width="2"/>
+  <text x="480" y="682" font-family="Arial, sans-serif" font-size="24" fill="#F5E6CA">◀</text>
+  <text x="640" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#F5E6CA">Canción 1 · Pareja 1</text>
+  <text x="800" y="682" font-family="Arial, sans-serif" font-size="24" fill="#F5E6CA">▶</text>
+
+  <text x="40" y="50" font-family="Arial, sans-serif" font-size="20" fill="#F5E6CA">CUADRO 3 · Landing</text>
+</svg>

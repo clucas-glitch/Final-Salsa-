@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#FCBF49"/>
+      <stop offset="0.5" stop-color="#F77F00"/>
+      <stop offset="1" stop-color="#1A0B0B"/>
+    </radialGradient>
+    <radialGradient id="vinyl" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2a1212"/>
+      <stop offset="1" stop-color="#0d0505"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- vinilo acercandose / inclinandose -->
+  <ellipse cx="640" cy="470" rx="520" ry="260" fill="url(#vinyl)" stroke="#FCBF49" stroke-width="4"/>
+  <ellipse cx="640" cy="470" rx="420" ry="205" fill="none" stroke="#3a1c1c" stroke-width="2"/>
+  <ellipse cx="640" cy="470" rx="340" ry="165" fill="none" stroke="#3a1c1c" stroke-width="2"/>
+  <ellipse cx="640" cy="470" rx="170" ry="85" fill="#C1121F"/>
+  <ellipse cx="640" cy="470" rx="14" ry="7" fill="#F5E6CA"/>
+
+  <!-- flechas de movimiento de camara -->
+  <path d="M 640 120 L 640 230" stroke="#F5E6CA" stroke-width="6" stroke-dasharray="14 10" fill="none"/>
+  <polygon points="620,225 660,225 640,260" fill="#F5E6CA"/>
+  <text x="680" y="190" font-family="Arial, sans-serif" font-size="22" fill="#F5E6CA">la cámara baja y se inclina</text>
+
+  <!-- boton entrar presionado -->
+  <rect x="540" y="60" width="200" height="54" rx="27" fill="#C1121F" stroke="#F5E6CA" stroke-width="4"/>
+  <text x="640" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#F5E6CA">Entrar</text>
+
+  <!-- cursor -->
+  <polygon points="700,100 700,150 716,136 728,162 740,156 728,130 750,130" fill="#1A0B0B" stroke="#F5E6CA" stroke-width="2"/>
+
+  <!-- fundido -->
+  <text x="640" y="660" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#F5E6CA">La aguja cae · empieza a sonar la música</text>
+
+  <text x="40" y="50" font-family="Arial, sans-serif" font-size="20" fill="#1A0B0B">CUADRO 2 · Clic en "Entrar"</text>
+</svg>
